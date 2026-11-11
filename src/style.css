@@ -244,10 +244,10 @@ h2 { font-size: clamp(2.3rem, 5vw, 4.1rem); max-width: 16ch; }
 .pilares p { color: #cfcdd8; max-width: 34em; }
 .jeito__equipe { grid-area: equipe; align-self: end; position: relative; }
 .jeito__equipe img {
-  width: 100%; max-width: 440px; margin-left: auto;
+  width: 100%; height: auto; max-width: 440px; margin-left: auto;
   aspect-ratio: 408 / 470; object-fit: cover; object-position: 50% 100%;
-  -webkit-mask-image: linear-gradient(to bottom, transparent, #000 28%);
-  mask-image: linear-gradient(to bottom, transparent, #000 28%);
+  -webkit-mask-image: linear-gradient(to bottom, transparent, #000 28%), linear-gradient(to right, transparent, #000 12%, #000 88%, transparent);
+  mask-image: linear-gradient(to bottom, transparent, #000 28%), linear-gradient(to right, transparent, #000 12%, #000 88%, transparent); mask-composite: intersect; -webkit-mask-composite: source-in;
 }
 .jeito__equipe figcaption {
   position: absolute; left: 0; bottom: 24px;
@@ -535,7 +535,11 @@ h2 { font-size: clamp(2.3rem, 5vw, 4.1rem); max-width: 16ch; }
 
   .jeito__in { grid-template-columns: 1fr; grid-template-areas: "cabeca" "pilares" "equipe"; }
   .pilares { padding-bottom: 24px; }
-  .jeito__equipe img { margin-inline: auto; max-width: 380px; }
+  .jeito__equipe img {
+    margin-inline: auto; max-width: 380px; aspect-ratio: 408 / 380;
+    -webkit-mask-image: linear-gradient(to bottom, transparent, #000 12%), linear-gradient(to right, transparent, #000 12%, #000 88%, transparent);
+    mask-image: linear-gradient(to bottom, transparent, #000 12%), linear-gradient(to right, transparent, #000 12%, #000 88%, transparent); mask-composite: intersect; -webkit-mask-composite: source-in;
+  }
   .jeito__equipe figcaption { top: auto; bottom: 16px; left: 0; right: auto; }
 
   .mods__cabeca { display: block; }
