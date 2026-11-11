@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.impeccable/hook.cache.json
+.impeccable/review/
+.impeccable/config.local.json
+.mcp.json
+.env*

@@ -1,0 +1,547 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-11T18:45:19.106Z",
+  "title": "Design System: Ômega Personal Training",
+  "extensions": {
+    "colorMeta": {
+      "laranja": {
+        "role": "primary",
+        "displayName": "Laranja da Faixa",
+        "canonical": "#f7941d",
+        "oklch": "oklch(75.4% 0.165 62.8)",
+        "tonalRamp": [
+          "#120902",
+          "#3e1a00",
+          "#702b00",
+          "#9f4300",
+          "#c56600",
+          "#db934d",
+          "#eac09c",
+          "#fbebde"
+        ]
+      },
+      "laranja-forte": {
+        "role": "primary",
+        "displayName": "Laranja Aceso",
+        "canonical": "#ff9f2e",
+        "oklch": "oklch(78.4% 0.163 64.3)",
+        "tonalRamp": [
+          "#120902",
+          "#3d1a00",
+          "#6e2c00",
+          "#9d4500",
+          "#c36800",
+          "#d9944d",
+          "#e9c19c",
+          "#fbecde"
+        ]
+      },
+      "laranja-texto": {
+        "role": "primary",
+        "displayName": "Laranja de Leitura",
+        "canonical": "#a14e00",
+        "oklch": "oklch(51.8% 0.132 52.7)",
+        "tonalRamp": [
+          "#120904",
+          "#3c1b03",
+          "#6b2e00",
+          "#994600",
+          "#be692b",
+          "#d6946a",
+          "#e7c0a9",
+          "#faebe3"
+        ]
+      },
+      "chao": {
+        "role": "neutral",
+        "displayName": "Parede da Sala",
+        "canonical": "#f3f3f1",
+        "oklch": "oklch(96.4% 0.003 106.4)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252524",
+          "#424241",
+          "#616160",
+          "#828281",
+          "#a5a5a4",
+          "#c9c9c8",
+          "#eeeeee"
+        ]
+      },
+      "papel": {
+        "role": "neutral",
+        "displayName": "Papel",
+        "canonical": "#ffffff",
+        "oklch": "oklch(100.0% 0.000 89.9)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "tinta": {
+        "role": "neutral",
+        "displayName": "Piso de Borracha",
+        "canonical": "#0e0e0e",
+        "oklch": "oklch(16.4% 0.000 89.9)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "tinta-2": {
+        "role": "neutral",
+        "displayName": "Borracha Gasta",
+        "canonical": "#1b1b1b",
+        "oklch": "oklch(22.2% 0.000 89.9)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "tinta-3": {
+        "role": "neutral",
+        "displayName": "Junta do Piso",
+        "canonical": "#2a2a2a",
+        "oklch": "oklch(28.5% 0.000 89.9)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "noite": {
+        "role": "neutral",
+        "displayName": "Noite da Equipe",
+        "canonical": "#03040e",
+        "oklch": "oklch(11.3% 0.027 274.5)",
+        "tonalRamp": [
+          "#0b0b0d",
+          "#23252b",
+          "#3e414e",
+          "#5c6071",
+          "#7d8193",
+          "#a1a4b2",
+          "#c7c9d1",
+          "#edeef1"
+        ]
+      },
+      "texto": {
+        "role": "neutral",
+        "displayName": "Texto",
+        "canonical": "#121212",
+        "oklch": "oklch(18.2% 0.000 89.9)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "texto-2": {
+        "role": "neutral",
+        "displayName": "Texto Calmo",
+        "canonical": "#55524d",
+        "oklch": "oklch(44.0% 0.009 80.7)",
+        "tonalRamp": [
+          "#0b0b0a",
+          "#262523",
+          "#44423e",
+          "#64615c",
+          "#85827c",
+          "#a7a5a0",
+          "#cac9c6",
+          "#efeeed"
+        ]
+      },
+      "texto-claro": {
+        "role": "neutral",
+        "displayName": "Texto sobre o Piso",
+        "canonical": "#c9c5bf",
+        "oklch": "oklch(82.5% 0.009 78.3)",
+        "tonalRamp": [
+          "#0b0b0a",
+          "#262523",
+          "#44423e",
+          "#64615b",
+          "#85827c",
+          "#a7a5a0",
+          "#cac9c6",
+          "#efeeed"
+        ]
+      },
+      "linha": {
+        "role": "neutral",
+        "displayName": "Rejunte",
+        "canonical": "#dedbd5",
+        "oklch": "oklch(89.2% 0.009 84.6)",
+        "tonalRamp": [
+          "#0b0b0a",
+          "#262523",
+          "#44423e",
+          "#63615c",
+          "#85827c",
+          "#a7a5a0",
+          "#cac9c6",
+          "#efeeed"
+        ]
+      },
+      "whats": {
+        "role": "utility",
+        "displayName": "Verde do WhatsApp",
+        "canonical": "#25d366",
+        "oklch": "oklch(76.1% 0.201 149.7)",
+        "tonalRamp": [
+          "#030f05",
+          "#003006",
+          "#005600",
+          "#007d03",
+          "#00a135",
+          "#55be71",
+          "#a3d9ad",
+          "#e1f5e4"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Só o h1 da abertura (wdth 68)."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Títulos de seção (wdth 72)."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Nome da modalidade nos cards do bento (wdth 74)."
+      },
+      "title-sm": {
+        "displayName": "Title pequeno",
+        "purpose": "Pilares em laranja sobre o fundo noturno (wdth 78)."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "Subtítulo da abertura, em texto-2."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Texto corrido, números tabulares."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Texto dos botões."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "Rótulos de dados e legenda da marca."
+      }
+    },
+    "shadows": [
+      {
+        "name": "botao-laranja",
+        "value": "0 10px 24px -14px rgba(161, 78, 0, .7)",
+        "purpose": "Sob o botão laranja, tingida de laranja-texto."
+      },
+      {
+        "name": "botao-laranja-hover",
+        "value": "0 16px 30px -14px rgba(161, 78, 0, .75)",
+        "purpose": "Hover do botão laranja."
+      },
+      {
+        "name": "botao-tinta",
+        "value": "0 10px 24px -14px rgba(0, 0, 0, .6)",
+        "purpose": "Sob o botão escuro."
+      },
+      {
+        "name": "botao-tinta-hover",
+        "value": "0 16px 30px -14px rgba(0, 0, 0, .65)",
+        "purpose": "Hover do botão escuro."
+      },
+      {
+        "name": "moldura",
+        "value": "0 40px 70px -40px rgba(14, 14, 14, .55)",
+        "purpose": "Foto principal da abertura."
+      },
+      {
+        "name": "pilula",
+        "value": "0 14px 30px -12px rgba(14, 14, 14, .35)",
+        "purpose": "Status ao vivo."
+      },
+      {
+        "name": "card-levantado",
+        "value": "0 30px 50px -30px rgba(0, 0, 0, .9)",
+        "purpose": "Hover do card do bento sobre o piso."
+      },
+      {
+        "name": "painel",
+        "value": "0 24px 50px -20px rgba(14, 14, 14, .45)",
+        "purpose": "Menu aberto no celular."
+      },
+      {
+        "name": "flutuante",
+        "value": "0 14px 28px -10px rgba(14, 14, 14, .45)",
+        "purpose": "Bola do WhatsApp."
+      },
+      {
+        "name": "flutuante-rotulo",
+        "value": "0 12px 24px -12px rgba(14, 14, 14, .5)",
+        "purpose": "Rótulo do botão flutuante."
+      }
+    ],
+    "motion": [
+      {
+        "name": "mola",
+        "value": "linear(0, 0.04, 0.135, 0.255, 0.396, 0.529, 0.66, 0.769, 0.862, 0.94, 0.996, 1.037, 1.063, 1.077, 1.082, 1.08, 1.073, 1.063, 1.052, 1.041, 1.03, 1.021, 1.013, 1.006, 1.001, 0.998, 0.995, 0.994, 0.993, 0.993, 0.994, 0.995, 0.996, 0.996, 0.997, 0.998, 0.999, 0.999, 1, 1, 1)",
+        "duration": "700ms",
+        "stiffness": 260,
+        "damping": 20,
+        "mass": 1,
+        "purpose": "Detalhes de resposta: setas, traço do CTA, sublinhado, sinal de mais, barras do menu, card do bento. Ultrapassa cerca de 8%."
+      },
+      {
+        "name": "mola-firme",
+        "value": "linear(0, 0.033, 0.097, 0.187, 0.287, 0.38, 0.479, 0.57, 0.645, 0.717, 0.779, 0.827, 0.871, 0.903, 0.932, 0.954, 0.97, 0.983, 0.992, 0.998, 1.003, 1.006, 1.007, 1.008, 1.008, 1.008, 1.007, 1.007, 1.006, 1.005, 1.004, 1.003, 1.003, 1.002, 1.002, 1.001, 1.001, 1.001, 1.001, 1, 1)",
+        "duration": "470ms",
+        "stiffness": 420,
+        "damping": 34,
+        "mass": 1,
+        "purpose": "Soltar de botões, painel do menu, entrada da abertura, saída do botão flutuante. Ultrapassa cerca de 1%."
+      },
+      {
+        "name": "mola-viva",
+        "value": "linear(0, 0.06, 0.193, 0.374, 0.559, 0.742, 0.893, 1.016, 1.099, 1.151, 1.172, 1.171, 1.153, 1.124, 1.092, 1.059, 1.031, 1.006, 0.989, 0.977, 0.971, 0.97, 0.972, 0.976, 0.981, 0.987, 0.993, 0.997, 1.001, 1.003, 1.005, 1.005, 1.005, 1.005, 1.004, 1.003, 1.002, 1.001, 1, 1, 1)",
+        "duration": "1000ms",
+        "stiffness": 180,
+        "damping": 13,
+        "mass": 1,
+        "purpose": "Chegadas notáveis: pílula de status e entrada do botão flutuante. Ultrapassa cerca de 17%."
+      },
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.23, 1, 0.32, 1)",
+        "purpose": "Opacidade, sombras, revelações e todo apertar (110ms)."
+      },
+      {
+        "name": "apertar",
+        "value": "transform 110ms var(--ease-out)",
+        "purpose": "Estado :active; scale(.97) botões, .985 card, .92 setas/menu/bola."
+      },
+      {
+        "name": "lente-js",
+        "value": "RIGIDEZ 210, AMORTECIMENTO 21, RAIO 96px, dt máx 1/30s",
+        "purpose": "Integrador de mola em JS para posição e raio da lente do bento; só ponteiro fino, desligada sob movimento reduzido."
+      },
+      {
+        "name": "entrada-abertura",
+        "value": "entra-mov var(--t-mola) var(--mola-firme) + entra-op 500ms var(--ease-out); atraso --i × 70ms + 80ms",
+        "purpose": "Cascata de entrada do texto da abertura."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "tablet",
+        "value": "1024px"
+      },
+      {
+        "name": "celular",
+        "value": "860px"
+      },
+      {
+        "name": "pequeno",
+        "value": "560px"
+      },
+      {
+        "name": "ponteiro-fino",
+        "value": "(hover: hover) and (pointer: fine)"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Botão laranja",
+      "kind": "button",
+      "refersTo": "botao-laranja",
+      "description": "Ação principal (WhatsApp); uma por bloco. Apertar rápido, soltar com mola.",
+      "html": "<a class=\"ds-botao ds-botao--laranja\" href=\"#\"><span>Agendar pelo WhatsApp</span><svg viewBox=\"0 0 20 20\" width=\"20\" height=\"20\" aria-hidden=\"true\" style=\"fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M4 10h11M11 5.5 15.5 10 11 14.5\"/></svg></a>",
+      "css": ".ds-botao { font-family: var(--fonte, 'Archivo Variable', system-ui, sans-serif); display: inline-flex; align-items: center; justify-content: center; gap: 12px; min-height: 56px; padding: 0 24px 0 28px; border: 0; border-radius: 999px; font-weight: 700; font-size: 16.5px; letter-spacing: .005em; text-decoration: none; white-space: nowrap; cursor: pointer; transition: transform var(--t-mola-firme, 470ms) var(--mola-firme, cubic-bezier(0.23, 1, 0.32, 1)), background-color 200ms ease, box-shadow 300ms cubic-bezier(0.23, 1, 0.32, 1); } .ds-botao svg { transition: transform var(--t-mola, 700ms) var(--mola, cubic-bezier(0.23, 1, 0.32, 1)); } .ds-botao:hover { transform: translateY(-2px); } .ds-botao:hover svg { transform: translateX(4px); } .ds-botao:active { transform: scale(.97); transition: transform 110ms cubic-bezier(0.23, 1, 0.32, 1), background-color 200ms ease; } .ds-botao:focus-visible { outline: 3px solid var(--tinta, #0e0e0e); outline-offset: 3px; } .ds-botao--laranja { background: var(--laranja, #f7941d); color: var(--tinta, #0e0e0e); box-shadow: 0 10px 24px -14px rgba(161, 78, 0, .7); } .ds-botao--laranja:hover { background: var(--laranja-forte, #ff9f2e); box-shadow: 0 16px 30px -14px rgba(161, 78, 0, .75); }"
+    },
+    {
+      "name": "Botão escuro",
+      "kind": "button",
+      "refersTo": "botao-tinta",
+      "description": "Ação sobre fundos claros e sobre o bloco laranja do fechamento.",
+      "html": "<a class=\"ds-botao ds-botao--tinta\" href=\"#\"><span>Como chegar</span><svg viewBox=\"0 0 20 20\" width=\"20\" height=\"20\" aria-hidden=\"true\" style=\"fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M4 10h11M11 5.5 15.5 10 11 14.5\"/></svg></a>",
+      "css": ".ds-botao { font-family: var(--fonte, 'Archivo Variable', system-ui, sans-serif); display: inline-flex; align-items: center; justify-content: center; gap: 12px; min-height: 56px; padding: 0 24px 0 28px; border: 0; border-radius: 999px; font-weight: 700; font-size: 16.5px; letter-spacing: .005em; text-decoration: none; white-space: nowrap; cursor: pointer; transition: transform var(--t-mola-firme, 470ms) var(--mola-firme, cubic-bezier(0.23, 1, 0.32, 1)), background-color 200ms ease, box-shadow 300ms cubic-bezier(0.23, 1, 0.32, 1); } .ds-botao svg { transition: transform var(--t-mola, 700ms) var(--mola, cubic-bezier(0.23, 1, 0.32, 1)); } .ds-botao:hover { transform: translateY(-2px); } .ds-botao:hover svg { transform: translateX(4px); } .ds-botao:active { transform: scale(.97); transition: transform 110ms cubic-bezier(0.23, 1, 0.32, 1), background-color 200ms ease; } .ds-botao:focus-visible { outline: 3px solid var(--tinta, #0e0e0e); outline-offset: 3px; } .ds-botao--tinta { background: var(--tinta, #0e0e0e); color: var(--papel, #fff); box-shadow: 0 10px 24px -14px rgba(0, 0, 0, .6); } .ds-botao--tinta:hover { background: #262626; box-shadow: 0 16px 30px -14px rgba(0, 0, 0, .65); }"
+    },
+    {
+      "name": "Link forte",
+      "kind": "custom",
+      "refersTo": "link-forte",
+      "description": "Ação secundária ao lado de um botão: sublinhado laranja que sobe com mola.",
+      "html": "<a class=\"ds-link-forte\" href=\"#\">Ver modalidades</a>",
+      "css": ".ds-link-forte { font-family: var(--fonte, 'Archivo Variable', system-ui, sans-serif); display: inline-flex; align-items: center; min-height: 44px; color: var(--texto, #121212); font-weight: 700; text-decoration: underline; text-decoration-thickness: 2px; text-decoration-color: var(--laranja, #f7941d); text-underline-offset: 7px; transition: text-underline-offset var(--t-mola, 700ms) var(--mola, cubic-bezier(0.23, 1, 0.32, 1)), color 200ms ease; } .ds-link-forte:hover { text-underline-offset: 4px; } .ds-link-forte:focus-visible { outline: 3px solid var(--tinta, #0e0e0e); outline-offset: 3px; border-radius: 8px; }"
+    },
+    {
+      "name": "Navegação",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "Cabeçalho de vidro sobre a parede, links com fundo sutil no hover e botão escuro pequeno.",
+      "html": "<nav class=\"ds-nav\"><a href=\"#\">Como treinamos</a><a href=\"#\">Modalidades</a><a href=\"#\">Unidade</a><a class=\"ds-nav__cta\" href=\"#\">Agendar treino</a></nav>",
+      "css": ".ds-nav { font-family: var(--fonte, 'Archivo Variable', system-ui, sans-serif); display: flex; align-items: center; gap: 2px; padding: 12px 16px; background: rgba(243, 243, 241, .88); -webkit-backdrop-filter: saturate(1.4) blur(14px); backdrop-filter: saturate(1.4) blur(14px); border-bottom: 1px solid var(--linha, #dedbd5); } .ds-nav a { padding: 10px 14px; border-radius: 10px; color: var(--texto, #121212); font-size: 15.5px; font-weight: 600; text-decoration: none; transition: background-color 200ms ease; } .ds-nav a:hover { background: rgba(14, 14, 14, .06); } .ds-nav a:focus-visible { outline: 3px solid var(--tinta, #0e0e0e); outline-offset: 3px; border-radius: 8px; } .ds-nav .ds-nav__cta { margin-left: 12px; min-height: 44px; display: inline-flex; align-items: center; padding: 0 20px; border-radius: 999px; background: var(--tinta, #0e0e0e); color: var(--papel, #fff); font-weight: 700; font-size: 15px; } .ds-nav .ds-nav__cta:hover { background: #262626; }"
+    },
+    {
+      "name": "Status ao vivo",
+      "kind": "chip",
+      "refersTo": "status",
+      "description": "Pílula presa na foto da abertura; ponto verde com halo quando aberta, cinza quando fechada.",
+      "html": "<span class=\"ds-status ds-status--aberta\"><span class=\"ds-status__ponto\" aria-hidden=\"true\"></span>Aberta agora</span>",
+      "css": ".ds-status { font-family: var(--fonte, 'Archivo Variable', system-ui, sans-serif); display: inline-flex; align-items: center; gap: 10px; padding: 12px 18px 12px 14px; border-radius: 999px; background: var(--papel, #fff); color: var(--texto, #121212); font-size: 15px; font-weight: 650; white-space: nowrap; box-shadow: 0 14px 30px -12px rgba(14, 14, 14, .35); } .ds-status__ponto { width: 10px; height: 10px; border-radius: 50%; background: #9a958e; } .ds-status--aberta .ds-status__ponto { background: #138a3a; box-shadow: 0 0 0 4px rgba(19, 138, 58, .18); }"
+    },
+    {
+      "name": "Card do bento",
+      "kind": "card",
+      "refersTo": "tile",
+      "description": "Card de modalidade sobre o piso: foto em cima, título-link e CTA com traço que cresce; sobe 6px com mola no hover. A lente vive no JS.",
+      "html": "<article class=\"ds-tile\"><div class=\"ds-tile__foto\"></div><div class=\"ds-tile__texto\"><h3><a href=\"#\">Musculação</a></h3><p>Sala aberta de segunda a sexta, das 5h às 21h.</p><span class=\"ds-tile__cta\">Perguntar no WhatsApp</span></div></article>",
+      "css": ".ds-tile { font-family: var(--fonte, 'Archivo Variable', system-ui, sans-serif); display: flex; flex-direction: column; width: 320px; overflow: hidden; border-radius: var(--raio, 24px); background: var(--tinta-2, #1b1b1b); color: var(--papel, #fff); transition: transform var(--t-mola, 700ms) var(--mola, cubic-bezier(0.23, 1, 0.32, 1)), box-shadow 400ms cubic-bezier(0.23, 1, 0.32, 1); } .ds-tile__foto { height: 200px; background: #000; } .ds-tile__texto { padding: 24px 26px 26px; } .ds-tile h3 { margin: 0; font-size: 32px; font-weight: 800; font-variation-settings: 'wdth' 74; letter-spacing: -0.015em; line-height: .95; } .ds-tile h3 a { color: inherit; text-decoration: none; } .ds-tile p { margin: 10px 0 0; color: var(--texto-claro, #c9c5bf); } .ds-tile__cta { display: inline-flex; align-items: center; gap: 8px; margin-top: 18px; font-weight: 700; font-size: 15px; color: var(--laranja, #f7941d); } .ds-tile__cta::after { content: ''; width: 18px; height: 2px; background: currentColor; border-radius: 2px; transition: width var(--t-mola, 700ms) var(--mola, cubic-bezier(0.23, 1, 0.32, 1)); } .ds-tile:hover { transform: translateY(-6px); box-shadow: 0 30px 50px -30px rgba(0, 0, 0, .9); } .ds-tile:hover .ds-tile__cta::after { width: 30px; } .ds-tile:active { transform: scale(.985); transition: transform 110ms cubic-bezier(0.23, 1, 0.32, 1); } .ds-tile a:focus-visible { outline: 3px solid var(--laranja, #f7941d); outline-offset: 3px; border-radius: 8px; }"
+    },
+    {
+      "name": "Card laranja (sem foto)",
+      "kind": "card",
+      "refersTo": "tile-laranja",
+      "description": "Campo laranja com marca tipográfica estreita (wdth 64) no lugar da foto; texto tinta.",
+      "html": "<article class=\"ds-tile-laranja\"><p class=\"ds-tile-laranja__marca\" aria-hidden=\"true\">@parceira<br>nutricionista</p><h3>Nutrição</h3></article>",
+      "css": ".ds-tile-laranja { font-family: var(--fonte, 'Archivo Variable', system-ui, sans-serif); display: flex; flex-direction: column; justify-content: space-between; width: 320px; min-height: 260px; padding: 26px; border-radius: var(--raio, 24px); background: var(--laranja, #f7941d); color: var(--tinta, #0e0e0e); } .ds-tile-laranja__marca { margin: 0; font-size: 44px; font-weight: 800; font-variation-settings: 'wdth' 64; line-height: .92; letter-spacing: -0.02em; } .ds-tile-laranja h3 { margin: 0; font-size: 32px; font-weight: 800; font-variation-settings: 'wdth' 74; line-height: .95; }"
+    },
+    {
+      "name": "Seta da galeria",
+      "kind": "button",
+      "refersTo": "seta",
+      "description": "Botão circular contornado; enche de tinta com seta laranja no hover.",
+      "html": "<button class=\"ds-seta\" type=\"button\" aria-label=\"Próximas fotos\"><svg viewBox=\"0 0 24 24\" width=\"22\" height=\"22\" aria-hidden=\"true\" style=\"fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round\"><path d=\"M9 5l7 7-7 7\"/></svg></button>",
+      "css": ".ds-seta { display: grid; place-items: center; width: 54px; height: 54px; border: 1.5px solid var(--tinta, #0e0e0e); border-radius: 50%; background: none; color: var(--tinta, #0e0e0e); cursor: pointer; transition: transform var(--t-mola-firme, 470ms) var(--mola-firme, cubic-bezier(0.23, 1, 0.32, 1)), background-color 200ms ease, color 200ms ease; } .ds-seta:hover { background: var(--tinta, #0e0e0e); color: var(--laranja, #f7941d); } .ds-seta:active { transform: scale(.92); transition: transform 110ms cubic-bezier(0.23, 1, 0.32, 1); } .ds-seta:focus-visible { outline: 3px solid var(--tinta, #0e0e0e); outline-offset: 3px; }"
+    },
+    {
+      "name": "Botão flutuante do WhatsApp",
+      "kind": "custom",
+      "refersTo": "flutuante-bola",
+      "description": "Aparece fora da abertura e do fechamento/rodapé; a bola gira no hover e o rótulo, fora do fluxo, se revela por clip-path com mola.",
+      "html": "<a class=\"ds-flutuante\" href=\"#\" aria-label=\"Falar no WhatsApp\"><span class=\"ds-flutuante__rotulo\" aria-hidden=\"true\">Fale com a gente</span><span class=\"ds-flutuante__bola\"><svg viewBox=\"0 0 24 24\" width=\"32\" height=\"32\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M12 2.2A9.7 9.7 0 0 0 3.6 16.8L2.3 21.7l5-1.3A9.7 9.7 0 1 0 12 2.2zm0 17.7a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 19.9z\"/></svg></span></a>",
+      "css": ".ds-flutuante { font-family: var(--fonte, 'Archivo Variable', system-ui, sans-serif); position: relative; display: inline-flex; margin-left: 200px; text-decoration: none; } .ds-flutuante__bola { display: grid; place-items: center; width: 62px; height: 62px; border-radius: 50%; background: var(--whats, #25d366); color: var(--papel, #fff); box-shadow: 0 14px 28px -10px rgba(14, 14, 14, .45); transition: transform var(--t-mola, 700ms) var(--mola, cubic-bezier(0.23, 1, 0.32, 1)); } .ds-flutuante__rotulo { position: absolute; right: calc(100% + 10px); top: 50%; margin-top: -21px; pointer-events: none; padding: 11px 16px; border-radius: 999px; background: var(--tinta, #0e0e0e); color: var(--papel, #fff); font-weight: 650; font-size: 15px; white-space: nowrap; box-shadow: 0 12px 24px -12px rgba(14, 14, 14, .5); clip-path: inset(0 0 0 100% round 999px); opacity: 0; transform: translateX(8px); transition: clip-path 240ms cubic-bezier(0.23, 1, 0.32, 1), opacity 180ms cubic-bezier(0.23, 1, 0.32, 1), transform 240ms cubic-bezier(0.23, 1, 0.32, 1); } .ds-flutuante:hover .ds-flutuante__bola { transform: scale(1.06) rotate(-8deg); } .ds-flutuante:hover .ds-flutuante__rotulo, .ds-flutuante:focus-visible .ds-flutuante__rotulo { clip-path: inset(0 0 0 0 round 999px); opacity: 1; transform: none; transition: clip-path var(--t-mola, 700ms) var(--mola-firme, cubic-bezier(0.23, 1, 0.32, 1)), opacity 220ms cubic-bezier(0.23, 1, 0.32, 1), transform var(--t-mola, 700ms) var(--mola, cubic-bezier(0.23, 1, 0.32, 1)); } .ds-flutuante:active .ds-flutuante__bola { transform: scale(.92); transition: transform 110ms cubic-bezier(0.23, 1, 0.32, 1); } .ds-flutuante:focus-visible { outline: none; } .ds-flutuante:focus-visible .ds-flutuante__bola { outline: 3px solid var(--tinta, #0e0e0e); outline-offset: 3px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "A Sala da Ômega",
+    "overview": "O sistema visual não foi inventado; foi tirado da sala de musculação da própria academia. A parede clara vira o chão da página, a faixa laranja que corre na altura do espelho vira o único acento, o piso de borracha preto vira as seções escuras, e o emblema do leão é a marca. Quem conhece a academia reconhece a sala; quem não conhece vê um lugar real, não um molde de site de academia.\n\nA página alterna entre parede (claro, acolhedor, onde se lê com calma) e piso (escuro, denso, onde estão as fotos das modalidades). O laranja aparece como campo cheio, faixa ou botão, nunca como enfeite espalhado. Os títulos são estreitos e pesados, mas em caixa normal: falam com quem chega, não gritam. O movimento é físico: botões, cards e a lente das fotos se comportam como molas, com inércia e leve ultrapassagem, e somem quando o usuário pede menos movimento.\n\nRejeições confirmadas: o molde genérico de academia preto e laranja, com palavras gigantes vazadas (só contorno), anéis de texto girando e cunhas diagonais; texto com degradê; números e estatísticas inventados.",
+    "keyCharacteristics": [
+      "Paleta mapeada a materiais físicos da sala, cada cor com uma fonte e um papel.",
+      "Um laranja só, usado como campo, faixa e ação.",
+      "Archivo variável estreito (wdth 64–78), peso 800, caixa normal, entrelinha apertada.",
+      "Molas geradas por simulação física para todo movimento de resposta; apertar é rápido, soltar é mola.",
+      "Fotos reais da academia como protagonistas; nada de ilustração genérica."
+    ],
+    "rules": [
+      {
+        "name": "A Regra da Faixa Única",
+        "body": "Existe um laranja. Ele aparece como campo, faixa ou ação; não vira degradê, borda decorativa nem cor de ícone solto. Se uma tela pede um segundo acento, a resposta é foto, não cor.",
+        "section": "colors"
+      },
+      {
+        "name": "A Regra da Tinta sobre Laranja",
+        "body": "Todo texto sobre `laranja` ou `laranja-forte` é `tinta`. Texto laranja só existe sobre fundos escuros (`tinta`, `noite`) ou, sobre fundo claro, como `laranja-texto`.",
+        "section": "colors"
+      },
+      {
+        "name": "A Regra do Fundo da Foto",
+        "body": "Uma seção que recebe uma foto recortada sem moldura usa a cor do fundo da própria foto (como `noite` para a equipe), para a imagem pertencer ao lugar.",
+        "section": "colors"
+      },
+      {
+        "name": "A Regra da Caixa Normal",
+        "body": "Títulos são escritos como frases, em caixa normal, com ponto final quando são frase. Nenhum título tipografado vai em maiúsculas corridas; o peso e a largura estreita já dão a força.",
+        "section": "typography"
+      },
+      {
+        "name": "A Regra do Texto Sólido",
+        "body": "Texto é sempre cor chapada. Nada de degradê, contorno vazado (`-webkit-text-stroke`) ou textura dentro das letras.",
+        "section": "typography"
+      },
+      {
+        "name": "A Regra do Eixo",
+        "body": "Títulos usam sempre `font-variation-settings: 'wdth'` entre 64 e 78, com `text-wrap: balance` e espaçamento negativo (−0.015em a −0.025em). Corpo nunca é estreitado.",
+        "section": "typography"
+      },
+      {
+        "name": "A Regra da Faixa Contínua",
+        "body": "A faixa laranja atrás da foto da abertura só existe porque continua uma linha laranja que já está na foto. Se a foto mudar, as porcentagens mudam junto; a faixa nunca é colocada solta.",
+        "section": "layout"
+      },
+      {
+        "name": "A Regra do Toque Inteiro",
+        "body": "No celular, toda ação principal ocupa a largura da coluna e tem pelo menos 44px de altura (56px no botão padrão).",
+        "section": "layout"
+      },
+      {
+        "name": "A Regra da Luz de Teto",
+        "body": "Sombras têm deslocamento só vertical e espalhamento negativo; caem para baixo e somem antes da borda. Sombra de cor só sob o laranja, e tingida dele.",
+        "section": "elevation"
+      },
+      {
+        "name": "A Regra Apertar Rápido, Soltar Mola",
+        "body": "No `:active`, o elemento encolhe em 110ms com `--ease-out` (botões `scale(.97)`, card `scale(.985)`, setas, menu e bola do WhatsApp `scale(.92)`). Ao soltar, volta pela transição de mola do estado de repouso. Cor de fundo nunca usa mola (200ms `ease`).",
+        "section": "components"
+      },
+      {
+        "name": "A Regra do Ponteiro Fino",
+        "body": "Todo hover vive dentro de `@media (hover: hover) and (pointer: fine)`. Toque nunca herda estado de hover preso.",
+        "section": "components"
+      }
+    ],
+    "dos": [
+      "**Do** mapear qualquer cor nova a um material da sala antes de usar; se não houver fonte física, ela não entra.",
+      "**Do** usar `tinta` em todo texto sobre `laranja`, e `laranja-texto` (nunca `laranja`) para texto laranja sobre fundo claro.",
+      "**Do** escrever títulos em caixa normal, Archivo 800 com `wdth` entre 64 e 78, `text-wrap: balance`.",
+      "**Do** usar `--mola-firme` ao soltar e reposicionar, `--mola` em detalhes de resposta e `--mola-viva` só em chegadas importantes; apertar sempre em 110ms `--ease-out`.",
+      "**Do** colocar todo hover sob `(hover: hover) and (pointer: fine)` e dar ao movimento reduzido uma versão só de opacidade e cor.",
+      "**Do** usar fotos reais da academia, cortadas no raio do card, com `object-position` ajustado por foto.",
+      "**Do** deixar as ações principais com largura total no celular e altura mínima de 44px."
+    ],
+    "donts": [
+      "**Don't** usar o molde genérico de academia preto e laranja: palavras gigantes vazadas, anéis de texto girando, cunhas diagonais.",
+      "**Don't** colocar degradê, contorno vazado ou textura dentro de texto.",
+      "**Don't** escrever títulos tipografados em maiúsculas corridas.",
+      "**Don't** inventar números, estatísticas, depoimentos ou selos para preencher espaço.",
+      "**Don't** pôr rótulos-sobrancelha (kickers) acima dos títulos; o título fala sozinho.",
+      "**Don't** usar o verde do WhatsApp fora do botão flutuante, nem um segundo acento além do laranja.",
+      "**Don't** usar sombras duras deslocadas ou sombras cinza sob o botão laranja.",
+      "**Don't** animar cor de fundo com mola nem deixar hover ativo em telas de toque."
+    ]
+  }
+}

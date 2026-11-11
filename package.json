@@ -1,0 +1,17 @@
+{
+  "name": "omega-personal",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 5192",
+    "build": "vite build",
+    "preview": "vite preview --port 5193"
+  },
+  "dependencies": {
+    "@fontsource-variable/archivo": "5.3.0"
+  },
+  "devDependencies": {
+    "vite": "8.3.7"
+  }
+}
