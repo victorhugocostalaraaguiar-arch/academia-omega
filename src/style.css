@@ -209,16 +209,16 @@ h2 { font-size: clamp(2.3rem, 5vw, 4.1rem); max-width: 16ch; }
 .status--aberta .status__ponto { background: #138a3a; box-shadow: 0 0 0 4px rgba(19, 138, 58, .18); }
 
 /* entrada: a sequência do componente de hero do 21st.dev, com mola */
-@media (prefers-reduced-motion: no-preference) {
-  .js [data-entra] {
+@media all {
+  .js:not(.reduzido) [data-entra] {
     animation:
       entra-mov var(--t-mola) var(--mola-firme) both,
       entra-op 500ms var(--ease-out) both;
     animation-delay: calc(var(--i) * 70ms + 80ms);
   }
-  .js .abre__moldura { animation: revela 1100ms var(--ease-out) 60ms both; }
-  .js .abre__moldura img { animation: assenta 1400ms var(--ease-out) 60ms both; }
-  .js .status { animation: entra-mov var(--t-mola-viva) var(--mola-viva) 700ms both, entra-op 400ms var(--ease-out) 700ms both; }
+  .js:not(.reduzido) .abre__moldura { animation: revela 1100ms var(--ease-out) 60ms both; }
+  .js:not(.reduzido) .abre__moldura img { animation: assenta 1400ms var(--ease-out) 60ms both; }
+  .js:not(.reduzido) .status { animation: entra-mov var(--t-mola-viva) var(--mola-viva) 700ms both, entra-op 400ms var(--ease-out) 700ms both; }
 }
 @keyframes entra-mov { from { transform: translateY(20px); } }
 @keyframes entra-op { from { opacity: 0; } }
@@ -570,10 +570,18 @@ h2 { font-size: clamp(2.3rem, 5vw, 4.1rem); max-width: 16ch; }
   .flutuante__bola { width: 58px; height: 58px; }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
-  *, *::before, *::after { transition-property: opacity, color, background-color, border-color, filter !important; }
-  .tile__lupa { display: none !important; }
-  .tile[data-lente] .tile__base { filter: none !important; }
-  .flutuante { transform: none; }
+/* Movimento reduzido (sistema com animações desligadas): menos e mais suave,
+   não zero. Some o deslocamento, a mola com sobra e a lupa; fica a resposta
+   ao toque, curta e sem quique, e as trocas de cor e opacidade. */
+.reduzido { scroll-behavior: auto; }
+.reduzido .botao, .reduzido .seta, .reduzido .tile, .reduzido .flutuante__bola, .reduzido .cab__menu {
+  transition: transform 120ms var(--ease-out), background-color 200ms ease, box-shadow 200ms ease;
 }
+.reduzido .botao:hover, .reduzido .tile:hover { transform: none; }
+.reduzido .botao:hover .botao__seta { transform: none; }
+.reduzido .botao:active, .reduzido .tile:active { transform: scale(.98); }
+.reduzido .tile__lupa { display: none !important; }
+.reduzido .tile[data-lente] .tile__base { filter: none !important; }
+.reduzido .flutuante, .reduzido .flutuante--visivel { transform: none; transition: opacity 250ms var(--ease-out); }
+.reduzido .flutuante:hover .flutuante__bola { transform: none; }
+.reduzido .duvidas__lista summary::after { transition: transform 150ms var(--ease-out); }

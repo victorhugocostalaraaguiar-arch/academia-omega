@@ -2,7 +2,8 @@ import '@fontsource-variable/archivo/wdth.css';
 import './style.css';
 import { whats, situacao } from './dados.js';
 
-const reduzido = matchMedia('(prefers-reduced-motion: reduce)').matches;
+// decidido no <head> do index.html (respeita o sistema; ?movimento=1 força)
+const reduzido = document.documentElement.classList.contains('reduzido');
 const temPonteiro = matchMedia('(hover: hover) and (pointer: fine)').matches;
 
 // links de WhatsApp: data-whats="mensagem" (ou vazio para a mensagem padrão).

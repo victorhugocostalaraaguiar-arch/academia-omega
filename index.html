@@ -8,7 +8,16 @@
   <meta name="theme-color" content="#f7941d">
   <link rel="icon" href="/logo.png" type="image/png">
   <link rel="preload" href="/fotos/aluna-sala.webp" as="image">
-  <script>document.documentElement.classList.add('js');</script>
+  <script>
+    /* "Reduzir movimento" do sistema vira a classe .reduzido.
+       ?movimento=1 na URL força o movimento completo (para conferir as molas). */
+    (function () {
+      var r = document.documentElement;
+      r.classList.add('js');
+      var forca = /[?&]movimento=1(&|$)/.test(location.search);
+      if (!forca && matchMedia('(prefers-reduced-motion: reduce)').matches) r.classList.add('reduzido');
+    })();
+  </script>
 </head>
 <body>
   <a class="pular" href="#conteudo">Pular para o conteúdo</a>
@@ -126,8 +135,8 @@
 
           <article class="tile" data-lente>
             <div class="tile__foto">
-              <img class="tile__base" src="/fotos/alunas.webp" alt="Duas alunas sorrindo em frente ao espelho da sala de musculação" width="1242" height="2208" loading="lazy" style="--pos: 50% 16%">
-              <img class="tile__lupa" src="/fotos/alunas.webp" alt="" width="1242" height="2208" loading="lazy" aria-hidden="true" style="--pos: 50% 16%">
+              <img class="tile__base" src="/fotos/professora-leg-press.webp" alt="Professora da Ômega acompanhando de perto uma aluna no leg press" width="1060" height="582" loading="lazy" style="--pos: 38% 30%">
+              <img class="tile__lupa" src="/fotos/professora-leg-press.webp" alt="" width="1060" height="582" loading="lazy" aria-hidden="true" style="--pos: 38% 30%">
             </div>
             <div class="tile__texto">
               <h3><a class="tile__link" href="https://api.whatsapp.com/send?phone=5535997021297" data-whats="Olá! Quero saber sobre o personal training.">Personal</a></h3>
@@ -167,6 +176,7 @@
       </div>
       <ul class="galeria__trilho" data-trilho tabindex="0" aria-label="Fotos da academia (role para os lados)">
         <li class="galeria__larga"><img src="/fotos/turma-sala.webp" alt="Turma de alunos e professores reunida na sala de musculação, com o logo da Ômega na parede" width="640" height="1136" loading="lazy"></li>
+        <li><img src="/fotos/alunas.webp" alt="Duas alunas sorrindo em frente ao espelho da sala de musculação" width="1242" height="2208" loading="lazy" style="object-position: 50% 22%"></li>
         <li><img src="/fotos/turma-escada.webp" alt="Alunos sentados na escada da academia, sorrindo para a foto" width="480" height="854" loading="lazy"></li>
         <li><img src="/fotos/spinning-aula.webp" alt="Aula de spinning, com alunos pedalando" width="640" height="1136" loading="lazy" style="object-position: 50% 40%"></li>
         <li><img src="/fotos/spinning-roxo.webp" alt="Aluna pedalando na aula de spinning com luz roxa" width="480" height="854" loading="lazy"></li>
