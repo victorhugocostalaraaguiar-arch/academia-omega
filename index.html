@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ômega Personal Training · Treino individualizado em Boa Esperança</title>
-  <meta name="description" content="Ômega Personal Training: acompanhamento de treino 100% individualizado, ambiente acolhedor e professores presentes. Musculação, spinning, personal e nutrição em Boa Esperança - MG. Seg a sex, 5h às 21h.">
+  <title>Ômega Personal Training · Academia de musculação, spinning e personal em Boa Esperança</title>
+  <meta name="description" content="Academia completa em Boa Esperança - MG: musculação e spinning no plano livre, com professores de sala que montam o treino e corrigem a execução, e personal individualizado para quem quer acompanhamento exclusivo. Seg a sex, 5h às 21h.">
   <meta name="theme-color" content="#f7941d">
   <link rel="icon" href="/logo.png" type="image/png">
-  <link rel="preload" href="/fotos/aluna-sala.webp" as="image">
+  <link rel="preload" href="/img/hero-academia-omega.jpg" as="image">
   <script>
     /* "Reduzir movimento" do sistema vira a classe .reduzido.
        ?movimento=1 na URL força o movimento completo (para conferir as molas). */
@@ -33,6 +33,7 @@
       </button>
       <nav class="cab__nav" id="menu" aria-label="Principal">
         <a href="#jeito">Como treinamos</a>
+        <a href="#professores">Professores</a>
         <a href="#modalidades">Modalidades</a>
         <a href="#unidade">Unidade</a>
         <a href="#duvidas">Dúvidas</a>
@@ -46,14 +47,19 @@
     <section class="abre" id="topo" aria-labelledby="abre-titulo">
       <div class="caixa abre__in">
         <div class="abre__texto">
-          <h1 id="abre-titulo" data-entra style="--i:0">Um treino só seu, com o professor do seu lado.</h1>
-          <p class="abre__sub" data-entra style="--i:1">Na Ômega, cada aluno tem o treino montado para o próprio objetivo e acompanhado de perto, num ambiente onde quem está começando se sente em casa.</p>
+          <h1 id="abre-titulo" data-entra style="--i:0">Academia completa, com professor do seu lado.</h1>
+          <p class="abre__sub" data-entra style="--i:1">Musculação e spinning no plano livre, para treinar no dia a dia, e personal individualizado para quem quer um professor só seu. Nos dois casos, o treino é montado para você e acompanhado de perto.</p>
           <div class="abre__acoes" data-entra style="--i:2">
             <a class="botao botao--laranja" href="https://api.whatsapp.com/send?phone=5535997021297" data-whats="Olá! Quero agendar meu primeiro treino na Ômega.">
               <span>Agendar pelo WhatsApp</span>
               <svg class="botao__seta" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5.5 15.5 10 11 14.5"/></svg>
             </a>
-            <a class="link-forte" href="#modalidades">Ver modalidades</a>
+            <!-- abre a Ômega no Google Maps, onde dá para avaliar. Quando tiver o link
+                 direto de avaliação do Perfil da Empresa no Google, troque o href por ele. -->
+            <a class="botao botao--contorno" href="https://www.google.com/maps/search/?api=1&amp;query=%C3%94mega+Personal+Training+Boa+Esperan%C3%A7a+MG" target="_blank" rel="noopener noreferrer">
+              <span>Avaliar no Google</span>
+              <svg class="botao__estrela" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.8l2.47 5.2 5.7.68-4.2 3.9 1.1 5.63L10 14.42l-5.07 2.8 1.1-5.64-4.2-3.9 5.7-.68z"/></svg>
+            </a>
           </div>
           <dl class="abre__fatos" data-entra style="--i:3">
             <div><dt>Horário</dt><dd>Seg a sex, 5h às 21h</dd></div>
@@ -63,7 +69,7 @@
 
         <figure class="abre__foto">
           <div class="abre__moldura">
-            <img src="/fotos/aluna-sala.webp" alt="Aluna gestante sorrindo na sala de musculação da Ômega, embaixo do emblema da academia" width="1080" height="1440" fetchpriority="high">
+            <img src="/img/hero-academia-omega.jpg" alt="Sala de musculação da Ômega, com estação de polias, halteres e a porta preta da sala de spinning ao fundo" width="1600" height="900" fetchpriority="high">
           </div>
           <figcaption class="status" data-status>
             <span class="status__ponto" aria-hidden="true"></span>
@@ -77,27 +83,48 @@
     <section class="jeito" id="jeito" aria-labelledby="jeito-titulo">
       <div class="caixa jeito__in">
         <div class="jeito__cabeca">
-          <h2 id="jeito-titulo">Aqui ninguém treina sozinho.</h2>
-          <p>É o que dá nome à Ômega: atendimento personalizado, do primeiro dia em que você chega.</p>
+          <h2 id="jeito-titulo">Aqui ninguém treina errado.</h2>
+          <p>A frase está na parede da recepção e vale para todo aluno. Mesmo no plano livre, sem personal exclusivo, os professores da sala montam o seu treino, corrigem a execução e acompanham a sua evolução. Ninguém fica sozinho nem sem orientação.</p>
         </div>
         <ol class="pilares">
           <li>
-            <h3>100% individualizado</h3>
-            <p>Seu treino é montado para o seu objetivo, o seu ritmo e a sua rotina. Nada de ficha genérica.</p>
+            <h3>Treino montado para você</h3>
+            <p>No plano livre ou no personal, o treino parte do seu objetivo, do seu ritmo e da sua rotina. Nada de ficha genérica.</p>
           </li>
           <li>
             <h3>Ambiente acolhedor</h3>
             <p>Primeira vez numa academia? Você é bem-vindo do jeito que chegar, sem ficar perdido no meio dos aparelhos.</p>
           </li>
           <li>
-            <h3>Professores presentes</h3>
-            <p>A equipe acompanha de perto: corrige o movimento, ajusta a carga e incentiva quando o treino aperta.</p>
+            <h3>Execução corrigida na hora</h3>
+            <p>Os professores de sala acompanham o treino: corrigem o movimento, ajustam a carga e incentivam quando o treino aperta.</p>
           </li>
         </ol>
-        <figure class="jeito__equipe">
-          <img src="/fotos/equipe.webp" alt="Os três professores da Ômega de braços cruzados, de camiseta preta com o logo da academia" width="408" height="726" loading="lazy">
-          <figcaption>A equipe da Ômega</figcaption>
+        <figure class="jeito__foto">
+          <img src="/img/recepcao-manifesto-omega.jpg" alt="Recepção da Ômega com a frase na parede: Aqui ninguém treina errado! Seja bem vindo à Ômega Personal!" width="1600" height="900" loading="lazy">
+          <figcaption>A frase da recepção, logo na entrada</figcaption>
         </figure>
+      </div>
+    </section>
+
+    <!-- professores -->
+    <section class="profs" id="professores" aria-labelledby="profs-titulo">
+      <div class="caixa profs__in">
+        <div class="profs__texto">
+          <h2 id="profs-titulo">Professores na sala, durante o seu treino.</h2>
+          <p>Quem treina no plano livre conta com os professores de sala do começo ao fim: eles montam a ficha, mostram o movimento e voltam para conferir. Quem quer um professor exclusivo, série por série, pode contratar o personal.</p>
+          <a class="link-forte" href="https://api.whatsapp.com/send?phone=5535997021297" data-whats="Olá! Quero conhecer os professores e os planos da Ômega.">Conversar com a equipe</a>
+        </div>
+        <div class="profs__fotos">
+          <figure class="quadro profs__equipe">
+            <img src="/img/equipe-professores.webp" alt="Os três professores da Ômega de braços cruzados, de camiseta preta com o logo da academia" width="408" height="726" loading="lazy">
+            <figcaption>A equipe da Ômega</figcaption>
+          </figure>
+          <figure class="quadro profs__acao">
+            <img src="/img/professora-acompanhando.webp" alt="Professora da Ômega acompanhando de perto uma aluna no leg press" width="1060" height="582" loading="lazy">
+            <figcaption>Acompanhamento de perto, no leg press</figcaption>
+          </figure>
+        </div>
       </div>
     </section>
 
@@ -105,48 +132,35 @@
     <section class="mods" id="modalidades" aria-labelledby="mods-titulo">
       <div class="caixa">
         <div class="mods__cabeca">
-          <h2 id="mods-titulo">Quatro jeitos de treinar, o mesmo cuidado.</h2>
+          <h2 id="mods-titulo">Plano livre ou personal, o mesmo cuidado.</h2>
         </div>
 
         <div class="bento">
-          <article class="tile tile--alta" data-lente>
-            <div class="tile__foto">
-              <img class="tile__base" src="/fotos/musculacao.webp" alt="Aluna fazendo levantamento com barra e anilhas laranja na sala de musculação" width="1226" height="2178" loading="lazy" style="--pos: 50% 58%">
-              <img class="tile__lupa" src="/fotos/musculacao.webp" alt="" width="1226" height="2178" loading="lazy" aria-hidden="true" style="--pos: 50% 58%">
-            </div>
+          <article class="tile">
             <div class="tile__texto">
               <h3><a class="tile__link" href="https://api.whatsapp.com/send?phone=5535997021297" data-whats="Olá! Quero saber sobre a musculação na Ômega.">Musculação</a></h3>
-              <p>Sala aberta de segunda a sexta, das 5h às 21h, com o treino montado para você.</p>
+              <p>Plano livre, de segunda a sexta, das 5h às 21h. Treino montado e acompanhado pelos professores da sala.</p>
               <span class="tile__cta" aria-hidden="true">Perguntar no WhatsApp</span>
             </div>
           </article>
 
-          <article class="tile tile--larga" data-lente>
-            <div class="tile__foto">
-              <img class="tile__base" src="/fotos/spinning-hiit.webp" alt="Turma de spinning descansando depois de uma aula HIIT, com o professor ao centro" width="1440" height="1080" loading="lazy" style="--pos: 50% 88%">
-              <img class="tile__lupa" src="/fotos/spinning-hiit.webp" alt="" width="1440" height="1080" loading="lazy" aria-hidden="true" style="--pos: 50% 88%">
-            </div>
+          <article class="tile">
             <div class="tile__texto">
               <h3><a class="tile__link" href="https://api.whatsapp.com/send?phone=5535997021297" data-whats="Olá! Quero saber os horários e valores do spinning.">Spinning</a></h3>
-              <p>Aulas de bike indoor com música e ritmo. Horários das turmas pelo WhatsApp.</p>
+              <p>Aulas de bike indoor com música e ritmo, em sala própria. Horários das turmas pelo WhatsApp.</p>
               <span class="tile__cta" aria-hidden="true">Ver horários das turmas</span>
             </div>
           </article>
 
-          <article class="tile" data-lente>
-            <div class="tile__foto">
-              <img class="tile__base" src="/fotos/professora-leg-press.webp" alt="Professora da Ômega acompanhando de perto uma aluna no leg press" width="1060" height="582" loading="lazy" style="--pos: 38% 30%">
-              <img class="tile__lupa" src="/fotos/professora-leg-press.webp" alt="" width="1060" height="582" loading="lazy" aria-hidden="true" style="--pos: 38% 30%">
-            </div>
+          <article class="tile">
             <div class="tile__texto">
               <h3><a class="tile__link" href="https://api.whatsapp.com/send?phone=5535997021297" data-whats="Olá! Quero saber sobre o personal training.">Personal</a></h3>
-              <p>Acompanhamento individual com professor, pensado para o seu objetivo.</p>
+              <p>Para quem quer um professor só seu: acompanhamento individual do início ao fim de cada treino.</p>
               <span class="tile__cta" aria-hidden="true">Perguntar no WhatsApp</span>
             </div>
           </article>
 
           <article class="tile tile--laranja">
-            <p class="tile__marca" aria-hidden="true">@brunavinhas<br>nutricionista</p>
             <div class="tile__texto">
               <h3><a class="tile__link" href="https://api.whatsapp.com/send?phone=5535997021297" data-whats="Olá! Quero saber sobre o acompanhamento nutricional.">Nutrição</a></h3>
               <p>Acompanhamento nutricional com a nutricionista parceira <a class="tile__extra" href="https://www.instagram.com/brunavinhasnutricionista/" target="_blank" rel="noopener">@brunavinhasnutricionista</a>.</p>
@@ -156,7 +170,7 @@
         </div>
 
         <div class="valores">
-          <p><strong>Valores e condições do mês?</strong> A gente passa direto no WhatsApp, junto com o plano que faz sentido para você.</p>
+          <p><strong>Valores e condições do mês?</strong> A gente passa direto no WhatsApp, junto com o plano que faz sentido para você: livre ou com personal.</p>
           <a class="botao botao--laranja" href="https://api.whatsapp.com/send?phone=5535997021297" data-whats="Olá! Quero saber os valores dos planos da Ômega.">
             <span>Pedir valores</span>
             <svg class="botao__seta" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5.5 15.5 10 11 14.5"/></svg>
@@ -165,23 +179,38 @@
       </div>
     </section>
 
-    <!-- galeria -->
-    <section class="galeria" id="galeria" aria-labelledby="galeria-titulo">
-      <div class="caixa galeria__topo">
-        <h2 id="galeria-titulo">Quem treina com a gente.</h2>
-        <div class="galeria__setas">
-          <button class="seta" type="button" data-galeria="-1" aria-label="Fotos anteriores"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
-          <button class="seta" type="button" data-galeria="1" aria-label="Próximas fotos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+    <!-- estrutura -->
+    <section class="estrutura" id="estrutura" aria-labelledby="estrutura-titulo">
+      <div class="caixa">
+        <div class="estrutura__cabeca">
+          <h2 id="estrutura-titulo">A estrutura, do jeito que ela é.</h2>
+          <p>Fotos da própria academia, sem retoque de catálogo.</p>
+        </div>
+
+        <h3 class="estrutura__sub">Sala de musculação</h3>
+        <div class="estrutura__largas">
+          <figure class="quadro quadro--largo">
+            <img src="/img/estrutura-musculacao-01.jpg" alt="Aparelhos de musculação sobre o piso de borracha preto: torre de agachamento com anilhas, puxador e esteira ao fundo" width="1600" height="900" loading="lazy">
+          </figure>
+          <figure class="quadro quadro--largo">
+            <img src="/img/estrutura-musculacao-02.jpg" alt="Sala de musculação ampla e iluminada, com bancos, máquinas e uma torre de halteres em primeiro plano" width="1600" height="900" loading="lazy">
+          </figure>
+        </div>
+
+        <div class="spinning">
+          <div class="spinning__texto">
+            <h3 class="estrutura__sub">Sala de spinning</h3>
+            <p>Uma sala só para as aulas de bike indoor, com porta própria e as bicicletas enfileiradas. Os horários das turmas são passados no WhatsApp.</p>
+            <a class="link-forte" href="https://api.whatsapp.com/send?phone=5535997021297" data-whats="Olá! Quero saber os horários das turmas de spinning.">Ver horários das turmas</a>
+          </div>
+          <figure class="quadro quadro--alto">
+            <img src="/img/porta-sala-spinning.jpg" alt="Porta preta da sala de spinning com o emblema do leão da Ômega e o texto Sala de Spinning em laranja" width="900" height="1600" loading="lazy" style="--pos: 50% 30%">
+          </figure>
+          <figure class="quadro quadro--alto">
+            <img src="/img/bikes-spinning-01.jpg" alt="Fileira de bicicletas de spinning dentro da sala, com ventilador e ar-condicionado na parede" width="900" height="1600" loading="lazy" style="--pos: 50% 82%">
+          </figure>
         </div>
       </div>
-      <ul class="galeria__trilho" data-trilho tabindex="0" aria-label="Fotos da academia (role para os lados)">
-        <li class="galeria__larga"><img src="/fotos/turma-sala.webp" alt="Turma de alunos e professores reunida na sala de musculação, com o logo da Ômega na parede" width="640" height="1136" loading="lazy"></li>
-        <li><img src="/fotos/alunas.webp" alt="Duas alunas sorrindo em frente ao espelho da sala de musculação" width="1242" height="2208" loading="lazy" style="object-position: 50% 22%"></li>
-        <li><img src="/fotos/turma-escada.webp" alt="Alunos sentados na escada da academia, sorrindo para a foto" width="480" height="854" loading="lazy"></li>
-        <li><img src="/fotos/spinning-aula.webp" alt="Aula de spinning, com alunos pedalando" width="640" height="1136" loading="lazy" style="object-position: 50% 40%"></li>
-        <li><img src="/fotos/spinning-roxo.webp" alt="Aluna pedalando na aula de spinning com luz roxa" width="480" height="854" loading="lazy"></li>
-        <li><img src="/fotos/spinning-neon.webp" alt="Turma de spinning pedalando com luz neon" width="408" height="726" loading="lazy" style="object-position: 50% 60%"></li>
-      </ul>
     </section>
 
     <!-- unidade -->
@@ -204,7 +233,6 @@
           </div>
         </div>
         <div class="unidade__visual">
-          <img class="unidade__fachada" src="/fotos/fachada.webp" alt="Fachada da academia com o nome Ômega Personal Training pintado na parede" width="1234" height="2188" loading="lazy">
           <div class="unidade__mapa">
             <iframe title="Mapa da Ômega Personal Training em Boa Esperança" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
               src="https://www.google.com/maps?q=R.+Pref.+Jos%C3%A9+Freire,+151,+Boa+Esperan%C3%A7a+-+MG&amp;output=embed"></iframe>

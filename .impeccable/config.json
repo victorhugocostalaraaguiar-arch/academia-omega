@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-09T13:12:40.081Z",
+        "reason": "Claude: falso positivo; o CSS entra via src/main.js e a leitura estática vê todo título a 16px. Escala real: h1 até 5.9rem, h2 até 4.1rem, corpo 17px (já registrado na crítica de 2026-11-11)"
+      }
+    ]
+  }
+}

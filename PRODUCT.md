@@ -38,6 +38,7 @@ Uma academia vizinha pode ter os mesmos aparelhos e o mesmo horário; o que ela 
 ## Capabilities and Constraints
 
 - Modalidades: musculação, aulas de spinning, atendimento personalizado (personal training) e nutrição com parceira (@brunavinhasnutricionista).
+- **A Ômega é uma academia completa, não só estúdio de personal** (confirmado em 2026-12-05): há o plano livre/convencional de musculação e spinning, em que os professores de sala montam o treino, corrigem a execução e acompanham o aluno, e o personal individualizado para quem quer um professor exclusivo. A frase da parede da recepção é "Aqui ninguém treina errado! Seja bem vindo à Ômega Personal!".
 - Horário em dias úteis: 5h às 21h (fonte: Google). **Sábado e domingo: em aberto**, a confirmar com a academia. Enquanto isso, o site diz "consulte no WhatsApp".
 - Horários das turmas de spinning: não publicados, só pelo WhatsApp.
 - O status "Aberta agora / Fechada" vem de `src/dados.js`, que é a fonte única dos fatos da academia. Os fatos mudam ali, não no HTML.
