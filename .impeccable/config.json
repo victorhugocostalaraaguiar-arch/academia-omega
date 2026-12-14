@@ -11,6 +11,15 @@
         ],
         "createdAt": "2026-12-09T13:12:40.081Z",
         "reason": "Claude: falso positivo; o CSS entra via src/main.js e a leitura estática vê todo título a 16px. Escala real: h1 até 5.9rem, h2 até 4.1rem, corpo 17px (já registrado na crítica de 2026-11-11)"
+      },
+      {
+        "rule": "side-tab",
+        "value": "*",
+        "files": [
+          "src/style.css"
+        ],
+        "createdAt": "2026-12-14T21:01:25.120Z",
+        "reason": "Claude: pre-existing intentional 6px orange strip along the bottom of the hero photo (the room's orange band, commented in CSS), not a side-tab accent on a card"
       }
     ]
   }

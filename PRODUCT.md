@@ -8,58 +8,82 @@ web
 
 ## Users
 
-Pessoas de Boa Esperança - MG e região procurando academia: querem saber o que a Ômega oferece, se está aberta, onde fica e como falar com alguém. A maioria chega pelo celular, muitas vezes vinda do Google ou do Instagram. *(Inferido do conteúdo atual do site; a confirmar.)*
+Pessoas de Boa Esperança - MG e região procurando academia: querem saber o que a Ômega oferece, se está aberta, onde fica e como falar com alguém. A maioria chega pelo celular, muitas vezes vinda do Google ou do Instagram.
 
 Alunos atuais usam o site de forma secundária, para conferir horário, endereço ou contato.
 
 ## Product Purpose
 
-A Ômega Personal Training ainda não tem site. Este é o primeiro, pensado como um site premium, à altura de uma academia que se apresenta pelo atendimento personalizado.
+Site premium da **Academia Ômega**, com cara de estúdio/academia de primeira linha.
 
-Sucesso significa o visitante abrir uma conversa no WhatsApp, seja para se matricular, perguntar valores ou conhecer o personal training. O WhatsApp é o único canal de conversão.
+Sucesso significa o visitante abrir uma conversa no WhatsApp: matrícula, planos e valores, aula de spinning, avaliação física e postural. O WhatsApp é o único canal de conversão.
 
-## Positioning
+## Positioning (atualizado em 2026-12-14)
 
-O diferencial da Ômega, confirmado pelo responsável pelo site:
+A Ômega se apresenta como **academia completa**, não como estúdio de personal.
 
-1. **Acompanhamento de treino 100% individualizado.** Cada aluno tem o treino montado e acompanhado para o seu objetivo; é o que o nome "Personal Training" promete.
-2. **Ambiente acolhedor.** Uma academia onde quem nunca treinou se sente bem-vindo, não intimidado.
-3. **Atenção dos professores.** Os professores estão presentes e acompanham de perto; a equipe é a prova do posicionamento.
+- **Três pilares no topo:** Musculação, Spinning e Reabilitação.
+- **Diferenciais:**
+  1. Ambiente climatizado e higienizado (higienização constante das máquinas).
+  2. Treino montado de acordo com o objetivo, por professores especializados.
+  3. Estrutura completa e moderna: máquinas de musculação e equipamentos de cardio.
+- **Manifesto:** "Aqui ninguém treina errado." (frase da parede da recepção).
 
-Uma academia vizinha pode ter os mesmos aparelhos e o mesmo horário; o que ela não pode copiar com verdade é esse acompanhamento individual feito por professores presentes. Não inventar nomes, currículos ou números da equipe para sustentar isso.
+## Regras de conteúdo
+
+- **Nome:** sempre "Academia Ômega" ou "Ômega". **A palavra "Personal" não aparece em nenhum texto do site** (título, menu, títulos, descrições, alt das fotos). A única exceção é a URL do Instagram (`instagram.com/omegapersonal`), que é o endereço real da conta; o texto visível do link é "Instagram da Ômega".
+- **Textos curtos:** títulos de impacto, selos curtos e frases de 1 a 2 linhas no máximo. Nada de parágrafos explicativos. Menos texto, mais hierarquia visual e fotos respirando.
+- **Sem preços numéricos (R$)** em lugar nenhum. Valores só pelo WhatsApp.
+- **Só fatos confirmados.** O que não foi confirmado aparece como "consulte pelo WhatsApp".
 
 ## Operating Context
 
-- Academia física em uma única unidade: R. Pref. José Freire, 151, Boa Esperança - MG, 37170-000.
-- Contato e matrícula pelo WhatsApp (35) 99702-1297 ou presencialmente na academia.
-- Instagram: @omegapersonal.
-- Os valores dos planos não são publicados; são passados no WhatsApp junto com as condições do momento.
+- Unidade única: R. Pref. José Freire, 151, Boa Esperança - MG.
+- WhatsApp (35) 99702-1297. Instagram: instagram.com/omegapersonal.
+- **Horário de funcionamento:**
+  - Segunda a sexta: 5h às 11h e 13h às 20h.
+  - Sábado: consulte pelo WhatsApp.
+  - Domingo: não é mencionado no site.
+- O status "Aberta agora / Fechada" vem de `src/dados.js`, fonte única dos horários.
 
-## Capabilities and Constraints
+## Modalidades e serviços
 
-- Modalidades: musculação, aulas de spinning, atendimento personalizado (personal training) e nutrição com parceira (@brunavinhasnutricionista).
-- **A Ômega é uma academia completa, não só estúdio de personal** (confirmado em 2026-12-05): há o plano livre/convencional de musculação e spinning, em que os professores de sala montam o treino, corrigem a execução e acompanham o aluno, e o personal individualizado para quem quer um professor exclusivo. A frase da parede da recepção é "Aqui ninguém treina errado! Seja bem vindo à Ômega Personal!".
-- Horário em dias úteis: 5h às 21h (fonte: Google). **Sábado e domingo: em aberto**, a confirmar com a academia. Enquanto isso, o site diz "consulte no WhatsApp".
-- Horários das turmas de spinning: não publicados, só pelo WhatsApp.
-- O status "Aberta agora / Fechada" vem de `src/dados.js`, que é a fonte única dos fatos da academia. Os fatos mudam ali, não no HTML.
-- Idioma: português do Brasil.
+- **Musculação:** o card mostra apenas os horários.
+- **Spinning:** terças, quintas e sábados. Botão de WhatsApp "Agende sua aula aqui".
+- **Avaliação física e postural:** substitui a antiga área de personal. Chamada "Agende sua avaliação física e postural".
+- **Reabilitação:** um dos três pilares; chamada curta para o WhatsApp.
+- **Nutrição:** "Desconto especial para alunos Ômega", com a nutricionista parceira @brunavinhasnutricionista.
+- **Consultoria:** online ou presencial.
+
+## Planos
+
+Mensal, Trimestral e Anual. Trimestral e Anual levam o selo "Desconto especial". Sem preços: um botão "Consultar planos e valores no WhatsApp" com mensagem pré-preenchida.
+
+## Fotos (em `public/img/`)
+
+- Hero: `hero-academia-omega.jpg`.
+- Manifesto: `recepcao-manifesto-omega.png` (versão editada, sem reflexo).
+- Musculação: três fotos horizontais na sequência `estrutura-musculacao-01.jpg`, `estrutura-musculacao-meio.jpg`, `estrutura-musculacao-02.jpg`.
+- Spinning: `spinning-professor.jpg` (quadrada, corte sem cortar a cabeça) e `spinning-sala-bikes.jpg` (horizontal).
+- Unidade: `fachada-academia-omega.jpg` (vertical), ao lado dos horários e do mapa, mostrando a logo circular e o número 151.
+- Professores: `equipe-professores.webp` e `professora-acompanhando.webp`.
+
+## Pendências
+
+- Link direto de avaliação do Google: o botão "Avaliar no Google" ainda aponta para `[COLE_O_LINK_DO_GOOGLE_AQUI]` no `index.html`.
 
 ## Brand Commitments
 
-- Nome: **Ômega Personal Training**, com acento no Ô.
-- Logo existente: `public/logo.png`.
-- Lema usado pela academia: "Performance · Saúde · Qualidade de vida".
-- Nenhuma outra regra de identidade foi definida pela academia.
+- Logo: `public/logo.png`. Lema: "Performance · Saúde · Qualidade de vida".
+- Paleta da própria sala: laranja #f7941d, preto do piso, parede clara.
 
 ## Evidence on Hand
 
-- Fotos reais da academia em `public/fotos/`: fachada, sala de musculação, aulas de spinning (inclusive com luz roxa ou neon), equipe de três professores, turmas e alunas.
-- "Nota 5,0 no Google": aparece no site atual, mas precisa ser verificada antes de publicar.
-- **Não existem**: depoimentos, número de alunos, preços públicos, nomes nem currículos dos professores, nem horário de fim de semana. Não fabricar nenhum desses.
+- **Não existem**: depoimentos, número de alunos, preços públicos, nomes nem currículos dos professores. Não fabricar nenhum desses.
 
 ## Product Principles
 
-1. **Toda página leva ao WhatsApp.** É o único caminho de conversão, então ele tem que estar sempre à mão, com mensagem pré-preenchida para o contexto.
-2. **Só fatos confirmados.** O que não foi confirmado com a academia aparece como "consulte no WhatsApp", nunca como suposição.
-3. **Pessoas reais, não banco de imagem.** As fotos da própria academia são a principal prova.
-4. **Premium sem afastar.** O site deve parecer de primeira linha, mas continuar acessível para o público de uma cidade do interior que procura uma academia perto de casa.
+1. **Toda página leva ao WhatsApp**, com mensagem pré-preenchida para o contexto.
+2. **Só fatos confirmados.**
+3. **Pessoas e espaço reais, não banco de imagem.**
+4. **Premium sem afastar:** visual de primeira linha, acessível para quem procura uma academia perto de casa.

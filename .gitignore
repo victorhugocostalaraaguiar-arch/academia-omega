@@ -8,3 +8,7 @@ dist/
 .agents/
 .claude/
 skills-lock.json
+
+# capturas de teste
+shots/
+.playwright-mcp/
