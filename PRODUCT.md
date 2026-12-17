@@ -70,7 +70,7 @@ Mensal, Trimestral e Anual. Trimestral e Anual levam o selo "Desconto especial".
 
 ## Pendências
 
-- Link direto de avaliação do Google: o botão "Avaliar no Google" ainda aponta para `[COLE_O_LINK_DO_GOOGLE_AQUI]` no `index.html`.
+- Nenhuma no momento. Link de avaliação de avaliação do Google, já no botão "Avaliar no Google": `https://search.google.com/local/writereview?placeid=ChIJyd0azM51tZQRSQQvxudSsHk`
 
 ## Brand Commitments
 
