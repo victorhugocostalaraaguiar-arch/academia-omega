@@ -40,7 +40,6 @@ addEventListener('pointerdown', (e) => {
   if (menuAberto() && !menu.contains(e.target) && !botaoMenu.contains(e.target)) abreMenu(false);
 });
 
-// borda no cabeçalho depois de rolar
 const cab = document.querySelector('[data-cab]');
 const marcaRolagem = () => cab.classList.toggle('cab--rolou', scrollY > 8);
 addEventListener('scroll', marcaRolagem, { passive: true });
@@ -59,5 +58,4 @@ const obsFlutuante = new IntersectionObserver((entradas) => {
 }, { threshold: 0.12 });
 for (const s of ['.abre', '.fecho', '.rodape']) obsFlutuante.observe(document.querySelector(s));
 
-// ano no rodapé
 document.querySelector('[data-ano]').textContent = new Date().getFullYear();

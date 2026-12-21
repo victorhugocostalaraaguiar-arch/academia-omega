@@ -42,7 +42,7 @@
         <a href="#modalidades">Modalidades</a>
         <a href="#planos">Planos</a>
         <a href="#unidade">Unidade</a>
-        <a class="botao botao--tinta botao--p" href="https://api.whatsapp.com/send?phone=5535997021297" data-whats="Olá! Vim pelo site e quero treinar na Academia Ômega.">Falar no WhatsApp</a>
+        <a class="botao botao--tinta botao--p" href="{{whatsapp}}" data-whats="Olá! Vim pelo site e quero treinar na Academia Ômega.">Falar no WhatsApp</a>
       </nav>
     </div>
   </header>
@@ -60,7 +60,7 @@
           </h1>
           <p class="abre__sub" data-entra style="--i:2">Treino montado para o seu objetivo, com professores na sala.</p>
           <div class="abre__acoes" data-entra style="--i:3">
-            <a class="botao botao--laranja" href="https://api.whatsapp.com/send?phone=5535997021297" data-whats="Olá! Quero agendar meu primeiro treino na Academia Ômega.">
+            <a class="botao botao--laranja" href="{{whatsapp}}" data-whats="Olá! Quero agendar meu primeiro treino na Academia Ômega.">
               <span>Agendar pelo WhatsApp</span>
               <svg class="botao__seta" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5.5 15.5 10 11 14.5"/></svg>
             </a>
@@ -78,7 +78,7 @@
           </div>
           <div class="status" data-status>
             <span class="status__ponto" aria-hidden="true"></span>
-            <span data-situacao>Seg a sex · 5h às 11h e 13h às 20h</span>
+            <span data-situacao>{{horario}}</span>
           </div>
         </figure>
       </div>
@@ -158,7 +158,7 @@
         <div class="spinning">
           <div class="spinning__texto">
             <h3 class="estrutura__sub">Spinning</h3>
-            <p>Aula animada em sala climatizada, com iluminação intensa para elevar a energia do treino. Terças, quintas e sábados.</p>
+            <p>Aula animada em sala climatizada, com iluminação intensa para elevar a energia do treino. {{spinningDias}}.</p>
           </div>
           <figure class="quadro quadro--quadrado">
             <img src="/img/spinning-professor.jpg" alt="Professor da Academia Ômega conduzindo a aula de spinning com microfone" width="1440" height="1440" loading="lazy" style="--pos: 50% 20%">
@@ -182,15 +182,15 @@
           <article class="tile tile--escuro">
             <h3>Musculação</h3>
             <dl class="horas">
-              <div><dt>Seg a sex</dt><dd>5h às 11h<br>13h às 20h</dd></div>
-              <div><dt>Sábado</dt><dd>Consulte pelo WhatsApp</dd></div>
+              <div><dt>{{semana}}</dt><dd>{{turnosLinhas}}</dd></div>
+              <div><dt>{{sabado}}</dt><dd>{{sabadoTexto}}</dd></div>
             </dl>
           </article>
 
           <article class="tile tile--laranja">
             <h3>Spinning</h3>
-            <p class="tile__dia">Terças, quintas e sábados</p>
-            <a class="botao botao--tinta tile__botao" href="https://api.whatsapp.com/send?phone=5535997021297" data-whats="Olá! Quero agendar uma aula de spinning na Academia Ômega.">
+            <p class="tile__dia">{{spinningDias}}</p>
+            <a class="botao botao--tinta tile__botao" href="{{whatsapp}}" data-whats="Olá! Quero agendar uma aula de spinning na Academia Ômega.">
               <span>Agende sua aula aqui</span>
               <svg class="botao__seta" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5.5 15.5 10 11 14.5"/></svg>
             </a>
@@ -198,13 +198,13 @@
 
           <article class="tile">
             <h3>Avaliação física e postural</h3>
-            <a class="link-forte tile__acao" href="https://api.whatsapp.com/send?phone=5535997021297" data-whats="Olá! Quero agendar minha avaliação física e postural na Academia Ômega.">Agende sua avaliação física e postural</a>
+            <a class="link-forte tile__acao" href="{{whatsapp}}" data-whats="Olá! Quero agendar minha avaliação física e postural na Academia Ômega.">Agende sua avaliação física e postural</a>
           </article>
 
           <article class="tile">
             <h3>Reabilitação</h3>
             <p>Volte a treinar com segurança.</p>
-            <a class="link-forte tile__acao" href="https://api.whatsapp.com/send?phone=5535997021297" data-whats="Olá! Quero saber sobre reabilitação na Academia Ômega.">Falar sobre reabilitação</a>
+            <a class="link-forte tile__acao" href="{{whatsapp}}" data-whats="Olá! Quero saber sobre reabilitação na Academia Ômega.">Falar sobre reabilitação</a>
           </article>
 
           <article class="tile">
@@ -216,7 +216,7 @@
           <article class="tile">
             <h3>Consultoria</h3>
             <p>Online ou presencial.</p>
-            <a class="link-forte tile__acao" href="https://api.whatsapp.com/send?phone=5535997021297" data-whats="Olá! Quero saber sobre a consultoria online ou presencial da Academia Ômega.">Saber da consultoria</a>
+            <a class="link-forte tile__acao" href="{{whatsapp}}" data-whats="Olá! Quero saber sobre a consultoria online ou presencial da Academia Ômega.">Saber da consultoria</a>
           </article>
         </div>
       </div>
@@ -246,7 +246,7 @@
           </li>
         </ul>
         <div class="planos__acao">
-          <a class="botao botao--laranja botao--g" href="https://api.whatsapp.com/send?phone=5535997021297" data-whats="Olá! Quero consultar os planos e valores da Academia Ômega (mensal, trimestral e anual).">
+          <a class="botao botao--laranja botao--g" href="{{whatsapp}}" data-whats="Olá! Quero consultar os planos e valores da Academia Ômega (mensal, trimestral e anual).">
             <span>Consultar planos e valores no WhatsApp</span>
             <svg class="botao__seta" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5.5 15.5 10 11 14.5"/></svg>
           </a>
@@ -261,13 +261,13 @@
           <p class="selo">Unidade</p>
           <h2 id="unidade-titulo">Boa Esperança, MG</h2>
           <dl class="dados">
-            <div><dt>Endereço</dt><dd>R. Pref. José Freire, 151<br>Boa Esperança - MG</dd></div>
-            <div><dt>Seg a sex</dt><dd>5h às 11h e 13h às 20h</dd></div>
-            <div><dt>Sábado</dt><dd>Consulte pelo WhatsApp</dd></div>
-            <div><dt>WhatsApp</dt><dd><a href="https://api.whatsapp.com/send?phone=5535997021297" data-whats>(35) 99702-1297</a></dd></div>
+            <div><dt>Endereço</dt><dd>{{enderecoLinhas}}</dd></div>
+            <div><dt>{{semana}}</dt><dd>{{turnos}}</dd></div>
+            <div><dt>{{sabado}}</dt><dd>{{sabadoTexto}}</dd></div>
+            <div><dt>WhatsApp</dt><dd><a href="{{whatsapp}}" data-whats>{{telefone}}</a></dd></div>
           </dl>
           <div class="unidade__acoes">
-            <a class="botao botao--tinta" href="https://www.google.com/maps/dir/?api=1&amp;destination=R.+Pref.+Jos%C3%A9+Freire,+151,+Boa+Esperan%C3%A7a+-+MG" target="_blank" rel="noopener">
+            <a class="botao botao--tinta" href="https://www.google.com/maps/dir/?api=1&amp;destination={{enderecoBusca}}" target="_blank" rel="noopener">
               <span>Como chegar</span>
               <svg class="botao__seta" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5.5 15.5 10 11 14.5"/></svg>
             </a>
@@ -278,7 +278,7 @@
         </figure>
         <div class="unidade__mapa">
           <iframe title="Mapa da Academia Ômega em Boa Esperança" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
-            src="https://www.google.com/maps?q=R.+Pref.+Jos%C3%A9+Freire,+151,+Boa+Esperan%C3%A7a+-+MG&amp;output=embed"></iframe>
+            src="https://www.google.com/maps?q={{enderecoBusca}}&amp;output=embed"></iframe>
         </div>
       </div>
     </section>
@@ -294,7 +294,7 @@
           </details>
           <details>
             <summary>Qual o horário?</summary>
-            <p>Seg a sex, 5h às 11h e 13h às 20h. Sábado: consulte pelo WhatsApp.</p>
+            <p>{{semana}}, {{turnos}}. {{sabadoFrase}}.</p>
           </details>
           <details>
             <summary>Quanto custa?</summary>
@@ -302,7 +302,7 @@
           </details>
           <details>
             <summary>Como faço a matrícula?</summary>
-            <p>Pelo WhatsApp (35) 99702-1297 ou direto na academia.</p>
+            <p>Pelo WhatsApp {{telefone}} ou direto na academia.</p>
           </details>
         </div>
       </div>
@@ -312,7 +312,7 @@
     <section class="fecho" aria-labelledby="fecho-titulo">
       <div class="caixa fecho__in">
         <h2 id="fecho-titulo">Seu primeiro treino começa com uma mensagem.</h2>
-        <a class="botao botao--tinta botao--g" href="https://api.whatsapp.com/send?phone=5535997021297" data-whats="Olá! Quero começar a treinar na Academia Ômega.">
+        <a class="botao botao--tinta botao--g" href="{{whatsapp}}" data-whats="Olá! Quero começar a treinar na Academia Ômega.">
           <span>Falar no WhatsApp</span>
           <svg class="botao__seta" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5.5 15.5 10 11 14.5"/></svg>
         </a>
@@ -328,19 +328,19 @@
       </div>
       <div>
         <p class="rodape__titulo">Contato</p>
-        <p><a href="https://api.whatsapp.com/send?phone=5535997021297" data-whats>WhatsApp (35) 99702-1297</a></p>
+        <p><a href="{{whatsapp}}" data-whats>WhatsApp {{telefone}}</a></p>
         <p><a href="https://www.instagram.com/omegapersonal/" target="_blank" rel="noopener">Instagram da Ômega</a></p>
       </div>
       <div>
         <p class="rodape__titulo">Endereço</p>
-        <p>R. Pref. José Freire, 151<br>Boa Esperança - MG</p>
-        <p>Seg a sex · 5h às 11h e 13h às 20h</p>
+        <p>{{enderecoLinhas}}</p>
+        <p>{{horario}}</p>
       </div>
     </div>
     <p class="caixa rodape__fim">© <span data-ano>2026</span> Academia Ômega</p>
   </footer>
 
-  <a class="flutuante" href="https://api.whatsapp.com/send?phone=5535997021297" data-whats data-flutuante aria-label="Falar no WhatsApp">
+  <a class="flutuante" href="{{whatsapp}}" data-whats data-flutuante aria-label="Falar no WhatsApp">
     <span class="flutuante__rotulo" aria-hidden="true">Fale com a gente</span>
     <span class="flutuante__bola">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2A9.7 9.7 0 0 0 3.6 16.8L2.3 21.7l5-1.3A9.7 9.7 0 1 0 12 2.2zm0 17.7a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 19.9zm4.4-6c-.2-.1-1.4-.7-1.7-.8s-.4-.1-.5.1-.6.8-.8 1-.3.2-.5.1a6.6 6.6 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.5-.4h-.5a.9.9 0 0 0-.6.3 2.6 2.6 0 0 0-.8 1.9 4.5 4.5 0 0 0 1 2.4 10.3 10.3 0 0 0 3.9 3.5c1.5.6 2 .7 2.8.6a2.3 2.3 0 0 0 1.5-1.1 1.9 1.9 0 0 0 .1-1.1c0-.1-.2-.2-.4-.3z"/></svg>

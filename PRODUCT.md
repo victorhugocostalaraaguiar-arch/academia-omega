@@ -44,7 +44,7 @@ A Ômega se apresenta como **academia completa**, não como estúdio de personal
   - Segunda a sexta: 5h às 11h e 13h às 20h.
   - Sábado: consulte pelo WhatsApp.
   - Domingo: não é mencionado no site.
-- O status "Aberta agora / Fechada" vem de `src/dados.js`, fonte única dos horários.
+- `src/dados.js` é a fonte única de telefone, endereço, horários e dias do spinning: o build injeta esses valores no `index.html` pelos marcadores `{{...}}` (`vite.config.js`), e o status "Aberta agora / Fechada" usa os mesmos dados.
 
 ## Modalidades e serviços
 
