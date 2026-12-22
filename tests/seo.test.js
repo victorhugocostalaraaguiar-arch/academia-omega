@@ -27,6 +27,11 @@ test('URL canônica e og:url apontam para o domínio oficial', () => {
   assert.equal(meta('og:url'), SITE);
 });
 
+test('verificação do Google Search Console está no <head>', () => {
+  const head = html.slice(0, html.indexOf('</head>'));
+  assert.match(head, /<meta name="google-site-verification" content="V6bwXqsaAzTEL3yj5jo5r8fIPIBXHb1T4nLhn8wp48I"/);
+});
+
 test('imagem de compartilhamento tem endereço completo e existe', () => {
   const imagem = meta('og:image');
   assert.equal(imagem, `${SITE}img/estrutura-musculacao-01.jpg`); // horizontal: a vertical sai cortada no WhatsApp
