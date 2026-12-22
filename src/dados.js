@@ -1,8 +1,12 @@
 // Fatos da Academia Ômega. Troque aqui, não no HTML: o build injeta estes
 // valores no index.html (vite.config.js) e o site usa os mesmos no navegador.
 export const omega = {
+  // Endereço oficial, com a barra no fim. Ao trocar, mude também public/robots.txt e public/sitemap.xml.
+  site: 'https://omegabe.com.br/',
+  instagram: 'https://www.instagram.com/omegapersonal/',
   telefone: '5535997021297',
   endereco: ['R. Pref. José Freire, 151', 'Boa Esperança - MG'],
+  cep: '37170-000',
   // Seg a sex, o mesmo horário: turnos [abre, fecha] em horas.
   semana: { rotulo: 'Seg a sex', dias: [1, 2, 3, 4, 5], turnos: [[5, 11], [13, 20]] },
   // Sábado não tem horário publicado. Domingo: sem atendimento publicado.
@@ -18,8 +22,43 @@ const sabadoFrase = `${sabado.rotulo}: ${sabado.texto[0].toLowerCase()}${sabado.
 export const whats = (texto = 'Olá! Vim pelo site e quero saber mais sobre a Academia Ômega.') =>
   `https://api.whatsapp.com/send?phone=${omega.telefone}&text=${encodeURIComponent(texto)}`;
 
+// Dados estruturados (schema.org) para o Google. Só entra o que está confirmado:
+// sábado e domingo ficam de fora porque não têm horário publicado.
+const DIAS_SCHEMA = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+const horaSchema = (h) => `${String(h).padStart(2, '0')}:00`;
+const [rua, cidadeUf] = omega.endereco;
+const [cidade, uf] = cidadeUf.split(' - ');
+const dadosEstruturados = {
+  '@context': 'https://schema.org',
+  '@type': 'ExerciseGym',
+  '@id': `${omega.site}#academia`,
+  name: 'Academia Ômega',
+  url: omega.site,
+  telephone: `+${omega.telefone}`,
+  image: `${omega.site}img/fachada-academia-omega.jpg`,
+  logo: `${omega.site}logo.png`,
+  address: {
+    '@type': 'PostalAddress',
+    streetAddress: rua,
+    addressLocality: cidade,
+    addressRegion: uf,
+    postalCode: omega.cep,
+    addressCountry: 'BR',
+  },
+  openingHoursSpecification: semana.turnos.map(([abre, fecha]) => ({
+    '@type': 'OpeningHoursSpecification',
+    dayOfWeek: semana.dias.map((d) => DIAS_SCHEMA[d]),
+    opens: horaSchema(abre),
+    closes: horaSchema(fecha),
+  })),
+  sameAs: [omega.instagram],
+};
+
 // Valores para os {{marcadores}} do index.html.
 export const fatosHtml = {
+  site: omega.site,
+  instagram: omega.instagram,
+  dadosEstruturados: JSON.stringify(dadosEstruturados),
   whatsapp: `https://api.whatsapp.com/send?phone=${omega.telefone}`,
   telefone: omega.telefone.replace(/^55(\d\d)(\d{5})(\d{4})$/, '($1) $2-$3'),
   enderecoLinhas: omega.endereco.join('<br>'),
