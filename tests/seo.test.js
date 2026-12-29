@@ -86,3 +86,12 @@ test('sitemap.xml lista só a página inicial', () => {
   const urls = [...readFileSync(publico('sitemap.xml'), 'utf8').matchAll(/<loc>(.*?)<\/loc>/g)].map((m) => m[1]);
   assert.deepEqual(urls, [SITE]);
 });
+
+test('fotos da página: todas existem e são WebP', () => {
+  const fotos = [...html.matchAll(/(?:src|href)="\/(img\/[^"]+)"/g)].map((m) => m[1]);
+  assert.ok(fotos.length > 0);
+  for (const foto of fotos) {
+    assert.match(foto, /\.webp$/);
+    assert.ok(existsSync(publico(foto)), foto);
+  }
+});
